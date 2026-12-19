@@ -12,6 +12,22 @@ VoxyMap LTS is a maintained client-side fork of [3D Maps Voxy Addon](https://git
 
 **Руководство / User guide:** [Русский](docs/USER_GUIDE_RU.md) · [English](docs/USER_GUIDE_EN.md)
 
+<!-- lts-field-kit-art:start -->
+
+## Как это работает
+
+Иллюстрации принципа работы, не скриншоты игры.
+
+![Объёмный ландшафт с рекой и меткой на холме.](docs/media/lts-field-kit/01.png)
+
+*Наклоните карту, чтобы разглядеть рельеф. Сразу видно, с какой стороны проще подняться на берег.*
+
+![Сектор обзора и луч направления на компасе.](docs/media/lts-field-kit/02.png)
+
+*Сектор на карте показывает, что попадает в кадр. Линия посередине указывает направление взгляда.*
+
+<!-- lts-field-kit-art:end -->
+
 ## Русский
 
 ### Что это
